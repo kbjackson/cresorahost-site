@@ -26,7 +26,9 @@ a:hover { color: #2c5a06; }
 /* ---------- Header ---------- */
 .header { background: var(--cr-bg); border-bottom: 1px solid #23251f; }
 .header .navbar-light { background: var(--cr-bg); }
-.header .navbar-brand .logo-img { max-height: 46px; }
+/* Logo: Theme Editor blocks external URLs in .tpl files, so the Cresora logo is set here */
+.header .navbar-brand { display: block; width: 130px; height: 46px; background: url("https://cresorawebdesign.com/wp-content/uploads/2026/08/cresoraweb-green-white-v5.svg") left center / contain no-repeat; overflow: hidden; text-indent: -9999px; }
+.header .navbar-brand .logo-img { display: none; }
 .header .navbar-brand { color: var(--cr-ink); font-weight: 800; }
 .header .search .form-control,
 .header .input-group.search .btn { background: var(--cr-surface); border-color: var(--cr-line); color: var(--cr-ink); }
