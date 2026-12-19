@@ -57,8 +57,12 @@ a:hover { color: #2c5a06; }
 #frmDomainHomepage .home-domain-search { background: var(--cr-bg) !important; color: var(--cr-ink); border: 0; }
 #frmDomainHomepage .home-domain-search h2 { color: var(--cr-ink); font-size: 2.4rem; font-weight: 800; }
 #frmDomainHomepage .home-domain-search .p-5 { padding-top: 4rem !important; padding-bottom: 4rem !important; }
-#frmDomainHomepage .input-group-wrapper { background: #fff; border-radius: 999px; padding: 6px; }
-#frmDomainHomepage .input-group-wrapper .form-control { border: 0; border-radius: 999px; box-shadow: none; font-size: 1.05rem; }
+#frmDomainHomepage .input-group-wrapper { background: #fff; border-radius: 18px; padding: 14px 16px; color: #1c2117; }
+#frmDomainHomepage .input-group-wrapper textarea,
+#frmDomainHomepage .input-group-wrapper .form-control { border: 0; border-radius: 12px; box-shadow: none; font-size: 1.05rem; background: transparent; color: #1c2117; }
+#frmDomainHomepage .input-group-wrapper .btn-group .btn,
+#frmDomainHomepage .input-group-wrapper label { color: #1c2117 !important; }
+#frmDomainHomepage .btn-success { background: transparent; border: 1px solid #7fb315; color: #2c5a06; }
 #frmDomainHomepage .btn { border-radius: 999px; }
 #frmDomainHomepage .tld-logos li { color: var(--cr-mute); }
 #frmDomainHomepage a, #frmDomainHomepage .text-muted { color: var(--cr-mute) !important; }
