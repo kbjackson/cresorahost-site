@@ -22,3 +22,6 @@ Cresora Web Design brand until a hosting logo exists: ground `#0A0A09`, lime `#9
 ## Links to the client area
 
 All order, domain and login links point to `https://portal.cresorahost.com/...` (WHMCS Cloud). Product links use the store slugs from WHMCS, for example `index.php?rp=/store//business-cloud-hosting`.
+
+## Client area favicon
+The Theme Editor blocks external URLs in .tpl files, so `whmcs-theme/favicon-64.png` is embedded as a base64 data URI in the Cresora theme's `header.tpl`, just before `</head>` (link tags with id `cresora-favicon` and an apple-touch-icon).
