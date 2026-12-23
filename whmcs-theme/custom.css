@@ -27,7 +27,10 @@ a:hover { color: #2c5a06; }
 .header { background: var(--cr-bg); border-bottom: 1px solid #23251f; }
 .header .navbar-light { background: var(--cr-bg); }
 /* Logo: Theme Editor blocks external URLs in .tpl files, so the Cresora logo is set here */
-.header .navbar-brand { display: block; width: 130px; height: 46px; background: url("https://cresorawebdesign.com/wp-content/uploads/2026/08/cresoraweb-green-white-v5.svg") left center / contain no-repeat; overflow: hidden; text-indent: -9999px; }
+.header .navbar-brand { display: block; width: 66px; height: 78px; margin: 6px 0; background: url("https://cresorahost.com/cresora-logo-white.png") left center / contain no-repeat; overflow: hidden; text-indent: -9999px; }
+/* Tagline next to the logo (added in header.tpl) */
+.header .cr-tagline { align-self: center; margin-right: 1.25rem; padding-left: 14px; border-left: 2px solid var(--cr-accent, #a3cc4e); color: var(--cr-ink, #f4f4f0); font-weight: 600; font-size: 1.05rem; letter-spacing: .01em; line-height: 1.2; white-space: nowrap; }
+@media (max-width: 575.98px) { .header .navbar-brand { width: 52px; height: 62px; } }
 .header .navbar-brand .logo-img { display: none; }
 .header .navbar-brand { color: var(--cr-ink); font-weight: 800; }
 .header .search .form-control,
